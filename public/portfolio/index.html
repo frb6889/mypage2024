@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Selected research and design projects by Yuran Su: MARS, BCI Interaction, and SIUNNERS.">
+<!-- previews:start -->
+<script>const previews={};</script>
+<!-- previews:end -->
 <title>Yuran Su — Selected Works</title>
 <style>
 * {box-sizing:border-box}
-body {margin:0;background:#181818;color:#efefed;font:15px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+body {margin:0;background:#efefed;color:#484847;font:15px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
 .shell {width:min(1440px,94%);margin:auto}
 header,nav,footer {display:flex;align-items:center;justify-content:space-between}
 header,footer {min-height:58px;font-size:14px}
@@ -17,14 +20,14 @@ h1 {font-size:16px;font-weight:550}
 a {color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 header a {text-decoration:none}
 a:hover {text-decoration:underline}
-a:focus-visible {outline:2px solid #5e5b5b;outline-offset:2px}
+a:focus-visible {outline:2px solid #555;outline-offset:2px}
 .page-stack {display:grid;gap:clamp(6px,1vw,16px)}
 .page-stack a {display:block;cursor:zoom-in;background:white}
 img,video {display:block;width:100%;height:auto}
 .page-stack img {aspect-ratio:auto 16/9}
 .notes {display:grid;grid-template-columns:30% 1fr;gap:24px;padding:20px 0 22px}
 h2 {font-size:18px;line-height:1.4;font-weight:550}
-.meta,dt {font-size:13px;color:#858181}
+.meta,dt {font-size:13px;color:#646462}
 .meta {margin-top:4px}
 .copy {max-width:90ch}
 dl {margin:9px 0;font-size:14px}
@@ -45,7 +48,7 @@ header {padding-block:10px}
 nav {min-height:32px}
 .copy {overflow-wrap:anywhere;min-width:0}
 .copy p+p {margin-top:.65em}
-#local {padding:12px;background:#000;margin-bottom:14px}
+#local {padding:12px;background:#fff;margin-bottom:14px}
 #issues {white-space:pre-wrap;font-size:13px}
 @media(max-width:520px){nav {font-size:11px;gap:12px} h1{font-size:14px}}
 </style>
@@ -163,7 +166,18 @@ function render(txt){
         if(first) img.fetchPriority='high';
         first=false;
         img.onerror=()=>{a.remove();warn('未能读取图片 '+src)};
-        img.src=src;
+        const entry=Object.hasOwn(previews,src) && previews[src];
+        if(entry){
+          const [big,mobile,w,h]=entry;
+          img.width=w;img.height=h;
+          img.style.aspectRatio='auto '+w+' / '+h;
+          const chosen=window.matchMedia('(max-width: 600px)').matches?mobile:big;
+          if(chosen!==src){
+            const failedOriginal=img.onerror;
+            img.onerror=()=>{img.onerror=failedOriginal;img.src=src};
+          }
+          img.src=chosen;
+        }else img.src=src;
       });
     }
     media(section,p.id+'-media');

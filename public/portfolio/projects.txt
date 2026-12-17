@@ -29,7 +29,7 @@
 
 [siunners]
 标题 = SIUNNERS
-页数 = 0
+页数 = 7
 副标题 = Independent design research · 2026
 简介 = SIUNNERS explores how humans and birds live together. I used acoustic analysis, computational design, and physical prototyping to translate the calls and movements of domesticated birds into wearable objects.
 
