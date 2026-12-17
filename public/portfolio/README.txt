@@ -8,8 +8,8 @@ Yuran Su — GitHub Pages Portfolio
 python3 -m http.server 8000
 ```
 
-然后打开 http://localhost:8000/。
-请不要仅用双击 HTML 判断媒体是否显示，因为浏览器可能阻止 file:// 下的自动文件检测。
+然后打开 http://localhost:8000/public/portfolio/
+
 
 其他说明：
 - media.js 顶部 externalLinks 可以添加外部视频/音乐链接，例如：
