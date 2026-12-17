@@ -1,0 +1,43 @@
+# 用纯文本 UTF-8 保存。项目从上到下排列，方括号开启一个新项目。
+# [bci] 对应 assets/bci/PNGS/，请用小写英文、数字或连字符作为唯一目录名。
+# 标题和页数写在不同的行。页数为 0 时只展示文字。图片从 1.png 开始连续编号。
+# 其他行可删。简介、信息和链接可以写多行。行首加 # 可注释该行。
+# 图片不是 png 时可加一行「格式 = jpg」。文件名不规则时设页数为 0，
+# 再每张图写一行「图片 = assets/bci/PNGS/cover.png」，按行排列。
+# 可选「导航 = BCI」单独指定短标题。英文等号和中文冒号均可。
+# 这个文件会公开，请勿填写私人信息。
+
+[mars]
+标题 = MARS
+页数 = 9
+副标题 = Collaborative research · 2025–2026
+简介 = Music as Rehabilitation Sparks (MARS) combines a brain–computer interface, a cable-driven hand exoskeleton, and interactive piano playing to support hand rehabilitation.
+信息 = Role | Lead Design Engineer, application system
+信息 = Research context | Neuroengineering Laboratory, Tsinghua University
+信息 = Recognition | Outstanding Graduation Project (Top 10%), Academy of Arts & Design, Tsinghua University
+链接标题 = Media coverage
+链接 = The Beijing News | https://m.bjnews.com.cn/detail/1781349839129172.html
+链接 = Tsinghua University News | https://www.tsinghua.edu.cn/info/1182/126895.htm
+
+[bci]
+标题 = BCI Interaction
+页数 = 1
+副标题 = Design engineering · 2024
+简介 = I designed and built a brain–computer interface for users with limited cursor control. Large targets make it easier to select frequently used activities such as calibration, training, and games.
+信息 = Role | Design Engineer
+信息 = Research context | Tsinghua University in collaboration with Neuracle
+
+[siunners]
+标题 = SIUNNERS
+页数 = 0
+副标题 = Independent design research · 2026
+简介 = SIUNNERS explores how humans and birds live together. I used acoustic analysis, computational design, and physical prototyping to translate the calls and movements of domesticated birds into wearable objects.
+
+# 新增项目时复制下面几行，去掉每行开头的 #，修改目录名和内容。
+# [example]
+# 标题 = Example
+# 页数 = 3
+# 副标题 = Independent project · 2026
+# 简介 = A short description.
+# 信息 = Role | Designer
+# 链接 = Project video | https://example.com/

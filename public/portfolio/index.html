@@ -2,49 +2,197 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Selected research and design projects by Yuran Su: MARS and SIUNNERS.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Selected research and design projects by Yuran Su: MARS, BCI Interaction, and SIUNNERS.">
 <title>Yuran Su — Selected Works</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="media.js"></script>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#181818;color:#efefed;font:15px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+.shell {width:min(1440px,94%);margin:auto}
+header,nav,footer {display:flex;align-items:center;justify-content:space-between}
+header,footer {min-height:58px;font-size:14px}
+nav {gap:clamp(16px,2vw,32px);font-size:12px;letter-spacing:.055em}
+h1,h2,p,dl,dd {margin:0}
+h1 {font-size:16px;font-weight:550}
+a {color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+header a {text-decoration:none}
+a:hover {text-decoration:underline}
+a:focus-visible {outline:2px solid #5e5b5b;outline-offset:2px}
+.page-stack {display:grid;gap:clamp(6px,1vw,16px)}
+.page-stack a {display:block;cursor:zoom-in;background:white}
+img,video {display:block;width:100%;height:auto}
+.page-stack img {aspect-ratio:auto 16/9}
+.notes {display:grid;grid-template-columns:30% 1fr;gap:24px;padding:20px 0 22px}
+h2 {font-size:18px;line-height:1.4;font-weight:550}
+.meta,dt {font-size:13px;color:#858181}
+.meta {margin-top:4px}
+.copy {max-width:90ch}
+dl {margin:9px 0;font-size:14px}
+dl div {display:grid;grid-template-columns:115px 1fr;margin:5px 0}
+.small-links {font-size:13px}
+section + section {margin-top:24px}
+section + section,footer {border-top:1px solid #cececa}
+.media:not([hidden]) {margin:0 0 24px}
+.media iframe {width:100%;border:0;aspect-ratio:16/9}
+@media(max-width:700px){
+ .shell {width:100%}
+ header,footer {padding:0 14px;min-height:50px}
+ .notes {grid-template-columns:1fr;gap:8px;padding:16px 14px}
+ dl div {grid-template-columns:1fr;margin:5px 0}
+}
+header,nav {flex-wrap:wrap;gap:8px 18px}
+header {padding-block:10px}
+nav {min-height:32px}
+.copy {overflow-wrap:anywhere;min-width:0}
+.copy p+p {margin-top:.65em}
+#local {padding:12px;background:#000;margin-bottom:14px}
+#issues {white-space:pre-wrap;font-size:13px}
+@media(max-width:520px){nav {font-size:11px;gap:12px} h1{font-size:14px}}
+</style>
+
 </head>
-<body>
-<div class="shell" id="top">
-<header class="masthead"><a href="./" class="name">Yuran Su</a><nav aria-label="Projects"><a href="#mars">MARS</a><a href="#siunners">SIUNNERS</a></nav></header>
-<main>
-<section class="intro"><p class="eyebrow">SELECTED WORKS / 2025–2026</p><h1>Research &amp;<br>Design Portfolio</h1><p class="lead">Music, physiological computing, and wearable design.</p><div id="full-portfolio" class="media" hidden></div></section>
-<section class="project" id="mars" aria-labelledby="mars-title">
-<div class="project-top"><span class="eyebrow">01 / 2025–2026</span><span class="eyebrow">Collaborative research</span></div>
-<div class="project-heading"><div><h2 id="mars-title">MARS</h2><p class="subtitle">Music as Rehabilitation Sparks</p></div><div class="mark" aria-hidden="true"><svg viewBox="0 0 140 66"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="138" height="64" rx="3"/><path d="M24 1v64M47 1v64M70 1v64M93 1v64M116 1v64"/><path d="M24 1v38M47 1v38M93 1v38M116 1v38" stroke-width="11"/></g></svg></div></div>
-<p class="description">A brain–computer interface (BCI)-assisted hand rehabilitation system that combines decoded motor intention, a cable-driven hand exoskeleton, and interactive piano playing.</p>
-<dl class="facts"><div><dt>Role</dt><dd>Lead Design Engineer — application system</dd></div><div><dt>Research context</dt><dd>Neuroengineering Laboratory, Tsinghua University</dd></div><div><dt>Recognition</dt><dd>Outstanding Graduation Project, Academy of Arts &amp; Design, Tsinghua University (Top 10%)</dd></div></dl>
-<div class="project-documentation" aria-labelledby="mars-doc-title">
-<div class="documentation-heading"><h3 id="mars-doc-title">Project documentation</h3><span class="eyebrow">09 pages</span></div>
-<div class="page-stack">
-<!-- MARS_PAGES_START -->
-<a class="portfolio-page" href="assets/mars/PNGS/1.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/1.png" alt="MARS project documentation, page 1" loading="eager" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/2.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/2.png" alt="MARS project documentation, page 2" loading="lazy" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/3.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/3.png" alt="MARS project documentation, page 3" loading="lazy" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/4.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/4.png" alt="MARS project documentation, page 4" loading="lazy" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/5.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/5.png" alt="MARS project documentation, page 5" loading="lazy" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/6.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/6.png" alt="MARS project documentation, page 6" loading="lazy" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/7.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/7.png" alt="MARS project documentation, page 7" loading="lazy" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/8.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/8.png" alt="MARS project documentation, page 8" loading="lazy" decoding="async"></a>
-<a class="portfolio-page" href="assets/mars/PNGS/9.png" target="_blank" rel="noopener"><img src="assets/mars/PNGS/9.png" alt="MARS project documentation, page 9" loading="lazy" decoding="async"></a>
-<!-- MARS_PAGES_END -->
+<body id="top">
+<div class="shell">
+<header>
+  <h1><a href="#top">Yuran Su</a></h1>
+  <nav aria-label="Projects"></nav>
+</header>
+<div id="local" hidden>
+  <label>本地预览 · 请选择同目录下的 projects.txt <input type="file" accept=".txt"></label>
+  <p id="issues" role="status"></p>
 </div>
+<main><noscript>Please enable JavaScript to view the portfolio.</noscript></main>
+<footer><span>Yuran Su · Selected Works</span><a href="#top">Back to top ↑</a></footer>
 </div>
-<div class="media" id="mars-media" hidden></div>
-<p class="small-links">Media coverage: <a href="https://m.bjnews.com.cn/detail/1781349839129172.html">The Beijing News</a> · <a href="https://www.tsinghua.edu.cn/info/1182/126895.htm">Tsinghua University News</a></p>
-</section>
-<section class="project" id="siunners" aria-labelledby="siunners-title">
-<div class="project-top"><span class="eyebrow">02 / 2026</span><span class="eyebrow">Independent design research</span></div>
-<div class="project-heading"><div><h2 id="siunners-title">SIUNNERS</h2><p class="subtitle">Acoustic Analysis &amp; Wearable Design</p></div><div class="mark" aria-hidden="true"><svg viewBox="0 0 140 66"><path d="M1 33h8l5-8 5 16 6-28 6 40 6-30 6 13 6-4 6 1 6-20 6 36 6-45 6 55 6-42 6 19 6-8 6 1 6-16 6 31 6-25 6 10 5-3h8" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg></div></div>
-<p class="description">An exploration of human–avian coexistence through acoustic analysis, computational design, and wearable objects, translating the vocal and movement patterns of domesticated birds into physical forms.</p>
-<dl class="facts"><div><dt>Role</dt><dd>Independent designer</dd></div><div><dt>Methods</dt><dd>Acoustic analysis, computational design, physical prototyping</dd></div></dl>
-<div class="media" id="siunners-media" hidden></div>
-</section>
-</main>
-<footer><span>Yuran Su · Selected Works</span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Back to top ↑</a></footer>
-</div>
-</body></html>
+<script>
+'use strict';
+const nav=document.querySelector('nav'), main=document.querySelector('main');
+const local=document.querySelector('#local'), issues=document.querySelector('#issues');
+function warn(message){
+  console.warn(message);
+  if(!local.hidden) issues.textContent+=message+'\n';
+}
+function parse(txt){
+  const projects=[], seen=new Set(['top','local','issues','full-portfolio']);
+  let p;
+  for(const [i,raw] of txt.split(/\r\n?|\n/).entries()){
+    const line=raw.trim();
+    if(!line || line.startsWith('#')) continue;
+    const error=()=>warn('请检查第 '+(i+1)+' 行：'+line);
+    if(line.startsWith('[')){
+      p=null;
+      const id=line.match(/^\[([a-z0-9][a-z0-9-]*)\]$/)?.[1];
+      if(!id || seen.has(id) || seen.has(id+'-media')){error();continue}
+      seen.add(id); seen.add(id+'-media');
+      p={id,页数:0,格式:'png',图片:[],信息:[],链接:[],简介:[]};
+      projects.push(p); continue;
+    }
+    const m=line.match(/^([^=：:]+)[=：:]\s*(.*)$/);
+    if(!p || !m){error();continue}
+    const k=m[1].trim(),v=m[2].trim();
+    if(!v) continue;
+    if(k==='页数'){
+      if(!/^\d+$/.test(v)||+v>1000){error();continue}
+      p[k]=Number(v);
+    }else if(k==='格式'){
+      if(!/^\.?(png|jpe?g|webp|avif|gif|svg)$/i.test(v)){error();continue}
+      p[k]=v.replace(/^\./,'');
+    }else if(['标题','导航','副标题','链接标题'].includes(k)) p[k]=v;
+    else if(k==='简介') p[k].push(v);
+    else if(k==='图片' && safe(v)) p[k].push(v);
+    else if(k==='信息'||k==='链接'){
+      const pair=v.split(/[|｜]/).map(x=>x.trim());
+      if(pair.length!==2||!pair.every(Boolean)||(k==='链接'&&!safe(pair[1]))){error();continue}
+      p[k].push(pair);
+    }else error();
+  }
+  for(const item of projects){
+    item.标题 ||= item.id;
+    item.图片=Array.from({length:item.页数},(_,i)=>'assets/'+item.id+'/PNGS/'+(i+1)+'.'+item.格式).concat(item.图片);
+  }
+  return projects;
+}
+function safe(path){
+  try{return /^(https?:|file:)$/.test(new URL(path,location.href).protocol)}
+  catch{return false}
+}
+function add(parent,tag,content='',className=''){
+  const el=document.createElement(tag);
+  if(content) el.textContent=content;
+  if(className) el.className=className;
+  parent.append(el);return el;
+}
+function media(parent,id){
+  const box=add(parent,'div','','media');box.hidden=true;box.id=id;
+}
+function render(txt){
+  issues.textContent='';
+  const projects=parse(txt);
+  if(!projects.length) throw Error('projects.txt 中没有有效项目');
+  nav.replaceChildren();main.replaceChildren();
+  let first=true;
+  for(const p of projects){
+    add(nav,'a',p.导航||p.标题).href='#'+p.id;
+    const section=add(main,'section');section.id=p.id;
+    section.setAttribute('aria-label',p.标题);
+    const notes=add(section,'div','','notes'), heading=add(notes,'div');
+    add(heading,'h2',p.标题);
+    if(p.副标题) add(heading,'p',p.副标题,'meta');
+    const copy=add(notes,'div','','copy');
+    for(const paragraph of p.简介) add(copy,'p',paragraph);
+    if(p.信息.length){
+      const dl=add(copy,'dl');
+      for(const [label,value] of p.信息){
+        const row=add(dl,'div');add(row,'dt',label);add(row,'dd',value);
+      }
+    }
+    if(p.链接.length){
+      const links=add(copy,'p',p.链接标题?p.链接标题+'  ':'','small-links');
+      p.链接.forEach(([label,url],i)=>{
+        if(i) links.append(' · ');
+        add(links,'a',label).href=url;
+      });
+    }
+    if(p.图片.length){
+      const stack=add(section,'div','','page-stack');
+      p.图片.forEach((src,i)=>{
+        const a=add(stack,'a');a.href=src;a.target='_blank';a.rel='noopener';
+        const img=add(a,'img');
+        img.alt=p.标题+' — page '+(i+1)+' of '+p.图片.length;
+        img.loading=first?'eager':'lazy';img.decoding='async';
+        if(first) img.fetchPriority='high';
+        first=false;
+        img.onerror=()=>{a.remove();warn('未能读取图片 '+src)};
+        img.src=src;
+      });
+    }
+    media(section,p.id+'-media');
+  }
+  media(main,'full-portfolio');
+  document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+function failed(err){
+  console.error(err);
+  if(!local.hidden) warn(err.message);
+  else main.textContent='Unable to load the portfolio. Please refresh the page.';
+}
+if(location.protocol==='file:'){
+  local.hidden=false;
+  document.querySelector('input').onchange=async e=>{
+    const file=e.target.files[0];if(!file)return;
+    try{render(await file.text())}catch(err){failed(err)}
+    e.target.value='';
+  };
+}else{
+  fetch('./projects.txt',{cache:'no-cache'}).then(r=>{
+    if(!r.ok) throw Error('projects.txt '+r.status);
+    return r.text();
+  }).then(txt=>{
+    render(txt);
+    const script=document.createElement('script');script.src='./media.js';
+    document.head.append(script);
+  }).catch(failed);
+}
+</script>
+</body>
+</html>
